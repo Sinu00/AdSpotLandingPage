@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 
-const VERIFY_TOKEN = process.env.INSTAGRAM_WEBHOOK_VERIFY_TOKEN || 'your_verify_token_here'
+// No fallback: without the env var set, verification always fails instead of accepting a guessable default.
+const VERIFY_TOKEN = process.env.INSTAGRAM_WEBHOOK_VERIFY_TOKEN
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams
@@ -9,7 +10,7 @@ export async function GET(request: NextRequest) {
   const challenge = searchParams.get('hub.challenge')
 
   if (mode && token) {
-    if (mode === 'subscribe' && token === VERIFY_TOKEN) {
+    if (VERIFY_TOKEN && mode === 'subscribe' && token === VERIFY_TOKEN) {
       console.log('Webhook verified')
       return new NextResponse(challenge)
     } else {

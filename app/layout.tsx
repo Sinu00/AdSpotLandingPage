@@ -4,22 +4,23 @@ import { Inter, Playfair_Display } from "next/font/google"
 import "./globals.css"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { ThemeProvider } from "@/components/theme-provider"
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-sans",
+  display: "swap",
 })
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
   variable: "--font-serif",
+  display: "swap",
 })
 
 export const metadata: Metadata = {
   title: {
     default: "ADSPOT EVENT | AdSpot | Premium Event Planning & Decoration Services in Kasaragod",
-    template: "%s | ADSPOT EVENT | AdSpot"
+    template: "%s | ADSPOT EVENT"
   },
   description: "ADSPOT EVENT (AdSpot) is Kasaragod's #1 event planning and decoration company. We specialize in weddings, corporate events, birthday celebrations, floral arrangements, and luxury hampers. Transform your special moments into unforgettable experiences with AdSpot.",
   keywords: [
@@ -67,34 +68,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://adspotevent.com',
+    url: '/',
     title: 'ADSPOT EVENT | AdSpot | Premium Event Planning & Decoration Services in Kasaragod',
     description: 'ADSPOT EVENT (AdSpot) is Kasaragod\'s #1 event planning and decoration company. We specialize in weddings, corporate events, birthday celebrations, floral arrangements, and luxury hampers.',
     siteName: 'ADSPOT EVENT',
     images: [
       {
         url: '/images/portfolio/wedding-1.jpg',
-        width: 1200,
-        height: 630,
+        width: 888,
+        height: 664,
         alt: 'ADSPOT EVENT - Wedding Planning & Decoration in Kasaragod',
-      },
-      {
-        url: '/images/portfolio/corporate-1.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'ADSPOT EVENT - Corporate Event Planning in Kasaragod',
-      },
-      {
-        url: '/images/portfolio/birthday-1.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'ADSPOT EVENT - Birthday Party Planning in Kasaragod',
-      },
-      {
-        url: '/images/portfolio/floral-1.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'ADSPOT EVENT - Floral Arrangements in Kasaragod',
       },
     ],
   },
@@ -102,12 +85,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'ADSPOT EVENT | AdSpot | Premium Event Planning & Decoration Services in Kasaragod',
     description: 'ADSPOT EVENT (AdSpot) is Kasaragod\'s #1 event planning and decoration company. We specialize in weddings, corporate events, birthday celebrations, floral arrangements, and luxury hampers.',
-    images: [
-      '/images/portfolio/wedding-1.jpg',
-      '/images/portfolio/corporate-1.jpg',
-      '/images/portfolio/birthday-1.jpg',
-      '/images/portfolio/floral-1.jpg'
-    ],
+    images: ['/images/portfolio/wedding-1.jpg'],
   },
   robots: {
     index: true,
@@ -120,14 +98,15 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    google: 'your-google-verification-code',
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
   },
-  other: {
-    'google-site-verification': 'your-google-verification-code',
-    'msvalidate.01': 'your-bing-verification-code',
-    'yandex-verification': 'your-yandex-verification-code',
-  },
+  manifest: '/site.webmanifest',
 }
 
 export default function RootLayout({
@@ -138,20 +117,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Favicon configuration */}
-
-        <link rel="apple-touch-icon" sizes="180x180" href="/logo/adspotlogosquare.png" />
-        
         {/* Microsoft tiles */}
         <meta name="msapplication-TileColor" content="#FFC333" />
-        <meta name="msapplication-TileImage" content="/logo/adspotlogosquare.png" />
+        <meta name="msapplication-TileImage" content="/android-chrome-192x192.png" />
         
         {/* Theme color */}
         <meta name="theme-color" content="#FFC333" />
-        
-        {/* Web manifest */}
-        <link rel="manifest" href="/site.webmanifest" />
-        
+
         {/* Enhanced Structured Data */}
         <script
           type="application/ld+json"
@@ -174,7 +146,7 @@ export default function RootLayout({
               "email": "adspotadvt@gmail.com",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "Kasaragod",
+                "streetAddress": "Bandichal Complex",
                 "addressLocality": "Kasaragod",
                 "addressRegion": "Kerala",
                 "addressCountry": "IN",
@@ -182,10 +154,9 @@ export default function RootLayout({
               },
               "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": "12.5031",
-                "longitude": "74.9899"
+                "latitude": "12.5031034",
+                "longitude": "74.9926335"
               },
-              "openingHours": "Mo-Sa 09:00-18:00",
               "priceRange": "₹₹",
               "currenciesAccepted": "INR",
               "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "UPI", "Digital Wallet"],
@@ -220,15 +191,9 @@ export default function RootLayout({
               ],
               "sameAs": [
                 "https://www.instagram.com/adspot_event",
-                "https://www.facebook.com/adspotevent"
+                "https://www.facebook.com/adspot.kasaragod/"
               ],
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "150",
-                "bestRating": "5"
-              },
-              "foundingDate": "2020",
+              "foundingDate": "2010",
               "slogan": "Transform your special moments into unforgettable experiences"
             })
           }}
@@ -259,7 +224,7 @@ export default function RootLayout({
               },
               "sameAs": [
                 "https://www.instagram.com/adspot_event",
-                "https://www.facebook.com/adspotevent"
+                "https://www.facebook.com/adspot.kasaragod/"
               ]
             })
           }}
@@ -313,14 +278,12 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${inter.variable} ${playfair.variable} font-sans`}>
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
-          <div className="flex min-h-screen flex-col">
-            <Header />
-            <main className="flex-1">{children}</main>
-            <Footer />
-          </div>
-        </ThemeProvider>
+      <body className={`${inter.variable} ${playfair.variable} font-sans antialiased`}>
+        <div className="flex min-h-screen flex-col">
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </div>
       </body>
     </html>
   )

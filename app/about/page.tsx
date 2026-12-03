@@ -29,33 +29,6 @@ const values = [
   }
 ]
 
-const team = [
-  {
-    name: "Shazu",
-    role: "Creative Director",
-    image: "/images/team/sarah.jpg",
-    bio: "With over 5 years of experience in event planning and design, Shazu leads our creative vision."
-  },
-  {
-    name: "Mahmood",
-    role: "Senior Event Planner",
-    image: "/images/team/raj.jpg",
-    bio: "Specializing in wedding and corporate events, Mahmood brings precision and creativity to every project."
-  },
-  {
-    name: "Unknown",
-    role: "Decor Specialist",
-    image: "/images/team/priya.jpg",
-    bio: "An expert in floral design and themed decorations with an eye for detail."
-  },
-  {
-    name: "Unknown",
-    role: "Project Manager",
-    image: "/images/team/alex.jpg",
-    bio: "Ensuring smooth execution of events with meticulous planning and coordination."
-  }
-]
-
 export default function AboutPage() {
   return (
     <div className="flex min-h-screen flex-col">
@@ -63,7 +36,7 @@ export default function AboutPage() {
       <section className="relative h-[40vh] min-h-[400px] w-full">
         <Image
           src="/images/about-hero.jpg"
-          alt="About Us"
+          alt="Event decoration by AdSpot in Kasaragod"
           fill
           className="object-cover"
           priority
@@ -71,11 +44,11 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-black/50">
           <div className="container flex h-full items-center px-4">
             <div>
-              <h1 className="font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
+              <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">
                 About Us
               </h1>
-              <p className="mt-4 max-w-xl text-lg text-white">
-                Creating magical moments and unforgettable experiences since 2015
+              <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/90">
+                Creating magical moments in Kasaragod since 2010
               </p>
             </div>
           </div>
@@ -83,15 +56,15 @@ export default function AboutPage() {
       </section>
 
       {/* Story Section */}
-      <section className="w-full bg-white py-16">
+      <section className="w-full bg-white py-20 lg:py-24">
         <div className="container px-4">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
               Our Story
             </h2>
             <div className="mt-6 space-y-6 text-lg text-gray-600">
               <p>
-                Founded in 2015, AdSpot Event has grown from a small local event planning service to one of
+                Founded in 2010, AdSpot has grown from a small local event planning service to one of
                 Kasaragod&apos;s most trusted names in event management and decoration.
               </p>
               <p>
@@ -110,13 +83,13 @@ export default function AboutPage() {
       </section>
 
       {/* Values Section */}
-      <section className="relative w-full bg-gray-50 py-16">
+      <section className="relative w-full bg-gray-50 py-20 lg:py-24">
         <div className="container px-4">
           <div className="mb-12 text-center">
-            <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
               Our Values
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
               The principles that guide us in creating exceptional experiences
             </p>
           </div>
@@ -131,7 +104,7 @@ export default function AboutPage() {
                   <div className="mb-4 rounded-full bg-gold-50 p-3">
                     <Icon className="h-6 w-6 text-gold-500" />
                   </div>
-                  <h3 className="mb-2 font-serif text-xl font-bold text-gray-900">{value.title}</h3>
+                  <h3 className="mb-2 font-serif text-xl font-semibold text-gray-900">{value.title}</h3>
                   <p className="text-gray-600">{value.description}</p>
                 </div>
               )
@@ -140,44 +113,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Team Section */}
-      <section className="relative w-full bg-white py-16">
-        <div className="container px-4">
-          <div className="mb-12 text-center">
-            <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Meet Our Team
-            </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
-              The creative minds behind your perfect events
-            </p>
-          </div>
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {team.map((member, index) => (
-              <div key={index} className="group text-center">
-                <div className="relative mb-4 aspect-square overflow-hidden rounded-lg">
-                  <Image
-                    src={member.image}
-                    alt={member.name}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                </div>
-                <h3 className="font-serif text-xl font-bold text-gray-900">{member.name}</h3>
-                <p className="mb-2 text-gold-500">{member.role}</p>
-                <p className="text-gray-600">{member.bio}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* CTA Section */}
-      <section className="w-full bg-gray-50 py-16">
+      <section className="w-full bg-white py-20 lg:py-24">
         <div className="container px-4 text-center">
-          <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
             Let&apos;s Create Something Special Together
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
             Ready to start planning your perfect event? Get in touch with our team today.
           </p>
           <div className="mt-8">

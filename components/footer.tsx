@@ -1,13 +1,12 @@
 import Link from "next/link"
 import Image from "next/image"
-import { Facebook, Instagram, Mail, MapPin, Phone, Twitter } from "lucide-react"
+import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
 
 export function Footer() {
   return (
     <footer className="bg-gray-900 text-white">
-      <div className="container px-4 py-12 md:py-16">
+      <div className="container px-4 py-14 md:py-20">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <Link href="/" className="inline-block">
@@ -20,11 +19,11 @@ export function Footer() {
               />
             </Link>
             <p className="mt-4 text-gray-400">
-              Premium event planning and decoration services in Kasaragod. Making your special moments unforgettable.
+              Event planning and decoration in Kasaragod since 2010. Weddings, corporate events, birthdays and more.
             </p>
             <div className="mt-6 flex space-x-4">
               <Link
-                href="https://www.instagram.com/adspot_event?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                href="https://www.instagram.com/adspot_event"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-800 text-gray-400 transition-colors hover:bg-gold-500 hover:text-white"
@@ -40,15 +39,6 @@ export function Footer() {
               >
                 <Facebook className="h-5 w-5" />
                 <span className="sr-only">Facebook</span>
-              </Link>
-              <Link
-                href="https://twitter.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-800 text-gray-400 transition-colors hover:bg-gold-500 hover:text-white"
-              >
-                <Twitter className="h-5 w-5" />
-                <span className="sr-only">Twitter</span>
               </Link>
             </div>
           </div>
@@ -85,48 +75,53 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="mt-1 h-5 w-5 flex-shrink-0 text-gold-500" />
                 <div>
-                  <p className="text-gray-400">+91 7736353636</p>
-                  <p className="text-gray-400">+91 8907488000</p>
+                  <a href="tel:+917736353636" className="block text-gray-400 hover:text-gold-500">+91 77363 53636</a>
+                  <a href="tel:+918907488000" className="block text-gray-400 hover:text-gold-500">+91 89074 88000</a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="mt-1 h-5 w-5 flex-shrink-0 text-gold-500" />
-                <p className="text-gray-400">adspotadvt@gmail.com</p>
+                <a href="mailto:adspotadvt@gmail.com" className="text-gray-400 hover:text-gold-500">adspotadvt@gmail.com</a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-1 h-5 w-5 flex-shrink-0 text-gold-500" />
-                <p className="text-gray-400">Kasaragod, Kerala, India</p>
+                <a
+                  href="https://maps.google.com/?cid=7121169159539239525"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-gold-500"
+                >
+                  Bandichal Complex, Kasaragod, Kerala 671121
+                </a>
               </li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-lg font-semibold">Subscribe</h3>
-            <p className="mt-4 text-gray-400">Subscribe to our newsletter for the latest updates and offers.</p>
-            <form className="mt-4 space-y-2">
-              <Input
-                type="email"
-                placeholder="Your email"
-                className="bg-gray-800 border-gray-700 text-white placeholder:text-gray-500"
-              />
-              <Button type="submit" className="w-full bg-gold-500 hover:bg-gold-600">
-                Subscribe
-              </Button>
-            </form>
+            <h3 className="text-lg font-semibold">Plan Your Event</h3>
+            <p className="mt-4 leading-relaxed text-gray-400">
+              Tell us your date, venue and idea on WhatsApp and we&apos;ll get back to you.
+            </p>
+            <Button asChild className="mt-4 w-full bg-gold-500 hover:bg-gold-600">
+              <a
+                href="https://wa.me/917736353636?text=Hi%20AdSpot!%20I'm%20planning%20an%20event%20and%20would%20like%20to%20know%20more."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Message on WhatsApp
+              </a>
+            </Button>
           </div>
         </div>
 
         <div className="mt-12 border-t border-gray-800 pt-8">
           <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
             <p className="text-sm text-gray-400">
-              &copy; {new Date().getFullYear()} AdSpot Event. All rights reserved.
+              &copy; {new Date().getFullYear()} ADSPOT EVENT. All rights reserved.
             </p>
             <div className="flex gap-4">
               <Link href="/privacy-policy" className="text-sm text-gray-400 hover:text-gold-500">
                 Privacy Policy
-              </Link>
-              <Link href="/terms-of-service" className="text-sm text-gray-400 hover:text-gold-500">
-                Terms of Service
               </Link>
             </div>
           </div>

@@ -106,7 +106,7 @@ export default function ServicesPage() {
       <section className="relative h-[40vh] min-h-[400px] w-full">
         <Image
           src="/images/services-hero.jpg"
-          alt="Our Services"
+          alt="Event decoration services by AdSpot"
           fill
           className="object-cover"
           priority
@@ -114,10 +114,10 @@ export default function ServicesPage() {
         <div className="absolute inset-0 bg-black/50">
           <div className="container flex h-full items-center px-4">
             <div>
-              <h1 className="font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
+              <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">
                 Our Services
               </h1>
-              <p className="mt-4 max-w-xl text-lg text-white">
+              <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/90">
                 Discover our comprehensive range of event planning and decoration services
               </p>
             </div>
@@ -126,23 +126,21 @@ export default function ServicesPage() {
       </section>
 
       {/* Services List */}
-      <section className="w-full bg-white py-16">
+      <section className="w-full bg-white py-20 lg:py-24">
         <div className="container px-4">
-          <div className="grid gap-16">
+          <div className="grid gap-20 lg:gap-24">
             {services.map((service, index) => {
               const Icon = service.icon
               return (
                 <div
                   key={service.id}
                   id={service.id}
-                  className={`grid gap-8 lg:grid-cols-2 ${
-                    index % 2 === 1 ? "lg:flex-row-reverse" : ""
-                  }`}
+                  className="grid scroll-mt-24 gap-8 lg:grid-cols-2 lg:gap-14"
                 >
-                  <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
+                  <div className={`relative aspect-[4/3] overflow-hidden rounded-lg ${index % 2 === 1 ? "lg:order-2" : ""}`}>
                     <Image
                       src={service.image}
-                      alt={service.title}
+                      alt={`${service.title} by AdSpot in Kasaragod`}
                       fill
                       className="object-cover"
                     />
@@ -152,11 +150,11 @@ export default function ServicesPage() {
                       <div className="rounded-full bg-gold-50 p-3">
                         <Icon className="h-6 w-6 text-gold-500" />
                       </div>
-                      <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900">
+                      <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900">
                         {service.title}
                       </h2>
                     </div>
-                    <p className="mt-4 text-lg text-gray-600">{service.description}</p>
+                    <p className="mt-4 text-lg leading-relaxed text-gray-600">{service.description}</p>
                     <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                       {service.features.map((feature, index) => (
                         <li key={index} className="flex items-center gap-2">
@@ -182,12 +180,12 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="w-full bg-gray-50 py-16">
+      <section className="w-full bg-gray-50 py-20 lg:py-24">
         <div className="container px-4 text-center">
-          <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
             Ready to Plan Your Event?
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
             Let us help you create an unforgettable experience. Get in touch with us today.
           </p>
           <div className="mt-8">

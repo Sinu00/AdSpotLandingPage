@@ -50,6 +50,7 @@ export function Header() {
   }, [scrolled])
 
   return (
+    <>
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
@@ -88,7 +89,7 @@ export function Header() {
               key={item.name}
               href={item.href}
               className={cn(
-                "text-sm font-semibold transition-colors",
+                "text-[15px] font-medium transition-colors",
                 pathname === item.href
                   ? "text-gold-500"
                   : scrolled
@@ -109,8 +110,9 @@ export function Header() {
           </Button>
         </div>
       </nav>
+    </header>
 
-      {/* Mobile menu */}
+      {/* Mobile menu: outside <header> so the header's backdrop blur can't make it see-through */}
       <div className={cn("fixed inset-0 z-50 bg-white lg:hidden", mobileMenuOpen ? "block" : "hidden")}>
         <div className="fixed inset-0 z-50">
           <div className="flex h-full flex-col overflow-y-scroll bg-white py-6 shadow-xl">
@@ -157,7 +159,7 @@ export function Header() {
                   <Button asChild size="lg" className="w-full gap-2 bg-gold-500 hover:bg-gold-600">
                     <Link href="tel:+917736353636" onClick={() => setMobileMenuOpen(false)}>
                       <Phone className="h-4 w-4" />
-                      <span>Call Us: +91 7736353636</span>
+                      <span>Call Us: +91 77363 53636</span>
                     </Link>
                   </Button>
                 </div>
@@ -166,6 +168,6 @@ export function Header() {
           </div>
         </div>
       </div>
-    </header>
+    </>
   )
 }

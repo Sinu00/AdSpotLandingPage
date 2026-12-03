@@ -19,7 +19,7 @@ export function ServiceCard({ title, description, icon: Icon, image, href }: Ser
       <div className="relative aspect-video overflow-hidden">
         <Image
           src={image || "/placeholder.svg"}
-          alt={title}
+          alt={`${title} by AdSpot in Kasaragod`}
           fill
           className="object-cover transition-transform duration-500 group-hover:scale-110"
         />
@@ -29,9 +29,9 @@ export function ServiceCard({ title, description, icon: Icon, image, href }: Ser
           <div className="rounded-full bg-gold-50 p-2">
             <Icon className="h-5 w-5 text-gold-500" />
           </div>
-          <h3 className="text-xl font-bold">{title}</h3>
+          <h3 className="font-serif text-xl font-semibold leading-snug">{title}</h3>
         </div>
-        <p className="text-gray-600">{description}</p>
+        <p className="leading-relaxed text-gray-600">{description}</p>
         <Link
           href={href}
           className="mt-4 inline-flex items-center text-sm font-medium text-gold-600 hover:text-gold-700"

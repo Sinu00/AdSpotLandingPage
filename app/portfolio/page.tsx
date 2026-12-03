@@ -154,7 +154,7 @@ export default function PortfolioPage() {
       <section className="relative h-[40vh] min-h-[400px] w-full">
         <Image
           src="/images/portfolio-hero.jpg"
-          alt="Our Portfolio"
+          alt="Event decoration portfolio by AdSpot"
           fill
           className="object-cover"
           priority
@@ -162,10 +162,10 @@ export default function PortfolioPage() {
         <div className="absolute inset-0 bg-black/50">
           <div className="container flex h-full items-center px-4">
             <div>
-              <h1 className="font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
+              <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">
                 Our Portfolio
               </h1>
-              <p className="mt-4 max-w-xl text-lg text-white">
+              <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/90">
                 Explore our collection of beautifully crafted events and celebrations
               </p>
             </div>
@@ -174,40 +174,41 @@ export default function PortfolioPage() {
       </section>
 
       {/* Categories Grid */}
-      <section className="w-full bg-white py-16">
+      <section className="w-full bg-white py-20 lg:py-24">
         <div className="container px-4">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {categories.map((category) => (
-              <div
-              key={category.id}
-              className="group overflow-hidden rounded-lg shadow-md transition-all hover:shadow-xl"
+              <a
+                key={category.id}
+                href={`#${category.id}`}
+                className="group overflow-hidden rounded-lg shadow-md transition-all hover:shadow-xl"
               >
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
                     src={category.image}
-                    alt={category.title}
+                    alt={`${category.title} by AdSpot in Kasaragod`}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
                     <div className="absolute bottom-0 w-full p-4">
-                      <h3 className="text-xl font-bold text-white">{category.title}</h3>
+                      <h3 className="font-serif text-2xl font-semibold text-white">{category.title}</h3>
                       <p className="mt-2 text-sm text-white/80">{category.description}</p>
                     </div>
                   </div>
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </div>
       </section>
 
       {/* Featured Projects */}
-      <section className="w-full bg-gray-50 py-16">
+      <section className="w-full bg-gray-50 py-20 lg:py-24">
         <div className="container px-4">
           {categories.map((category) => (
-            <div key={category.id} id={category.id} className="mb-16 last:mb-0">
-              <h2 className="mb-8 font-serif text-3xl font-bold tracking-tight text-gray-900">
+            <div key={category.id} id={category.id} className="mb-20 scroll-mt-24 last:mb-0">
+              <h2 className="mb-8 font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900">
                 {category.title}
               </h2>
               <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -219,13 +220,13 @@ export default function PortfolioPage() {
                     <div className="relative aspect-[4/3] overflow-hidden">
                       <Image
                         src={project.image}
-                        alt={project.title}
+                        alt={`${project.title}, decorated by AdSpot`}
                         fill
                         className="object-cover transition-transform duration-500 group-hover:scale-110"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
                         <div className="absolute bottom-0 w-full p-4">
-                          <h3 className="text-lg font-bold text-white">{project.title}</h3>
+                          <h3 className="text-lg font-semibold text-white">{project.title}</h3>
                           <p className="mt-1 text-sm text-white/80">{project.description}</p>
                         </div>
                       </div>
@@ -239,12 +240,12 @@ export default function PortfolioPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="w-full bg-white py-16">
+      <section className="w-full bg-white py-20 lg:py-24">
         <div className="container px-4 text-center">
-          <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
             Ready to Plan Your Event?
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
             Let us help you create an unforgettable experience. Get in touch with us today.
           </p>
           <div className="mt-8">

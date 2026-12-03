@@ -4,16 +4,16 @@
   "description": "ADSPOT EVENT is Kasaragod's leading event planning and decoration company specializing in weddings, corporate events, and celebrations.",
   "icons": [
     {
-      "src": "/logo/adspotlogosquare.png",
+      "src": "/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "/logo/adspotlogosquare.png",
+      "src": "/android-chrome-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ],
   "start_url": "/",

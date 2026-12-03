@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Image from "next/image"
-import { Mail, Phone, MapPin, Clock, Send } from "lucide-react"
+import { Mail, Phone, MapPin, MessageCircle, Send } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -19,26 +19,26 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    details: ["+91 1234567890", "+91 9876543210"],
-    href: "tel:+911234567890"
+    details: ["+91 77363 53636", "+91 89074 88000"],
+    href: "tel:+917736353636"
   },
   {
     icon: Mail,
     title: "Email",
-    details: ["contact@adspotevent.com", "info@adspotevent.com"],
-    href: "mailto:contact@adspotevent.com"
+    details: ["adspotadvt@gmail.com"],
+    href: "mailto:adspotadvt@gmail.com"
   },
   {
     icon: MapPin,
     title: "Address",
-    details: ["AdSpot Event", "Kasaragod, Kerala, India"],
-    href: "https://maps.app.goo.gl/iMw3KpHgyXCh4o4X6"
+    details: ["Bandichal Complex", "Kasaragod, Kerala 671121"],
+    href: "https://maps.google.com/?cid=7121169159539239525"
   },
   {
-    icon: Clock,
-    title: "Business Hours",
-    details: ["Monday - Saturday", "9:00 AM - 6:00 PM"],
-    href: null
+    icon: MessageCircle,
+    title: "WhatsApp",
+    details: ["+91 77363 53636", "Quickest way to reach us"],
+    href: "https://wa.me/917736353636"
   }
 ]
 
@@ -102,7 +102,7 @@ ${formData.message}`
       <section className="relative h-[40vh] min-h-[400px] w-full">
         <Image
           src="/images/contact-hero.jpg"
-          alt="Contact Us"
+          alt="Contact AdSpot event decorators in Kasaragod"
           fill
           className="object-cover"
           priority
@@ -110,10 +110,10 @@ ${formData.message}`
         <div className="absolute inset-0 bg-black/50">
           <div className="container flex h-full items-center px-4">
             <div>
-              <h1 className="font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
+              <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">
                 Contact Us
               </h1>
-              <p className="mt-4 max-w-xl text-lg text-white">
+              <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/90">
                 Get in touch with us to start planning your perfect event
               </p>
             </div>
@@ -122,7 +122,7 @@ ${formData.message}`
       </section>
 
       {/* Contact Information */}
-      <section className="w-full bg-white py-16">
+      <section className="w-full bg-white py-20 lg:py-24">
         <div className="container px-4">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {contactInfo.map((item, index) => {
@@ -135,7 +135,7 @@ ${formData.message}`
                   <div className="mb-4 rounded-full bg-gold-50 p-3">
                     <Icon className="h-6 w-6 text-gold-500" />
                   </div>
-                  <h3 className="mb-2 font-serif text-xl font-bold text-gray-900">{item.title}</h3>
+                  <h3 className="mb-2 font-serif text-xl font-semibold text-gray-900">{item.title}</h3>
                   <div className="space-y-1">
                     {item.details.map((detail, idx) => (
                       <p key={idx} className="text-gray-600">
@@ -143,8 +143,8 @@ ${formData.message}`
                           <a
                             href={item.href}
                             className="hover:text-gold-500"
-                            target={item.title === "Address" ? "_blank" : undefined}
-                            rel={item.title === "Address" ? "noopener noreferrer" : undefined}
+                            target={item.href?.startsWith("http") ? "_blank" : undefined}
+                            rel={item.href?.startsWith("http") ? "noopener noreferrer" : undefined}
                           >
                             {detail}
                           </a>
@@ -162,12 +162,12 @@ ${formData.message}`
       </section>
 
       {/* Contact Form & Map */}
-      <section className="w-full bg-gray-50 py-16">
+      <section className="w-full bg-gray-50 py-20 lg:py-24">
         <div className="container px-4">
           <div className="grid gap-8 lg:grid-cols-2">
             {/* Contact Form */}
             <div className="rounded-lg bg-white p-8 shadow-md">
-              <h2 className="mb-6 font-serif text-2xl font-bold text-gray-900">Send us a Message</h2>
+              <h2 className="mb-6 font-serif text-2xl font-semibold text-gray-900">Send us a Message</h2>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label htmlFor="name" className="mb-2 block text-sm font-medium text-gray-900">
@@ -242,6 +242,7 @@ ${formData.message}`
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
+                  title="Map showing AdSpot at Bandichal Complex, Kasaragod"
                 ></iframe>
               </div>
             </div>

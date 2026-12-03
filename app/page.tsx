@@ -20,14 +20,14 @@ export default function Home() {
         <HeroCarousel />
         <div className="absolute inset-0 flex items-center justify-center bg-black/40">
           <div className="container px-4 text-center">
-            <h1 className="font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
+            <h1 className="font-serif text-5xl font-semibold leading-[1.1] tracking-tight text-white sm:text-6xl md:text-7xl">
               <span className="block">Creating Magical</span>
               <span className="block text-gold-400">Moments</span>
             </h1>
-            <p className="mx-auto mt-4 max-w-2xl text-xl text-white">
-              ADSPOT EVENT - Kasaragod's Premier Event Planning & Decoration Services
+            <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-white/90 sm:text-xl">
+              Wedding, corporate and birthday event decoration in Kasaragod, since 2010.
             </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Button asChild size="lg" className="w-full sm:w-auto bg-gold-500 hover:bg-gold-600">
                 <Link href="/contact">Book Consultation</Link>
               </Button>
@@ -40,64 +40,64 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section className="w-full bg-white py-16" aria-label="AdSpot Event Services in Kasaragod">
+      <section className="w-full bg-white py-20 lg:py-24" aria-label="AdSpot Event Services in Kasaragod">
         <div className="container px-4">
-          <div className="mb-12 text-center">
-            <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <div className="mb-14 text-center">
+            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
               Our Services
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
             We offer a wide range of event planning and decoration services to make your special day unforgettable.
             </p>
           </div>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             <ServiceCard
-              title="Wedding Planning & Decoration in Kasaragod"
-              description="AdSpot Event specializes in wedding planning and decoration services in Kasaragod. Transform your wedding day with our exquisite decorations and flawless planning services."
+              title="Wedding Planning & Decoration"
+              description="Mandaps, stages, entrances and flowers, planned and set up by our team so you can enjoy the day."
               icon={Heart}
               image="/images/wedding.jpg"
               href="/services#wedding"
             />
             <ServiceCard
-              title="Corporate Events in Kasaragod"
-              description="AdSpot Event provides professional corporate event planning and decoration services in Kasaragod. Elevate your corporate events with sophisticated decor."
+              title="Corporate Events"
+              description="Conferences, product launches and company dinners with stage, backdrop and branded decor."
               icon={Building2}
               image="/images/corporate.jpg"
               href="/services#corporate"
             />
             <ServiceCard
-              title="Birthday Celebrations in Kasaragod"
-              description="AdSpot Event creates magical birthday celebrations in Kasaragod with creative themes and stunning decorations for all ages."
+              title="Birthday Celebrations"
+              description="Themed setups, balloon arches and cake tables for every age, from first birthdays to fiftieths."
               icon={Cake}
               image="/images/birthday.jpg"
               href="/services#birthday"
             />
             <ServiceCard
-              title="Floral Arrangements in Kasaragod"
-              description="AdSpot Event offers beautiful custom floral designs in Kasaragod to enhance any event or special occasion with exquisite arrangements."
+              title="Floral Arrangements"
+              description="Fresh floral installations, bouquets, centrepieces and car decoration for any occasion."
               icon={Flower2}
               image="/images/floral.jpg"
               href="/services#floral"
             />
             <ServiceCard
-              title="Custom Craft Items in Kasaragod"
-              description="AdSpot Event provides unique handcrafted items and personalized decor elements for your events in Kasaragod, Kerala."
+              title="Custom Craft Items"
+              description="Handmade name boards, signage, props and personalised decor made for your event."
               icon={Palette}
               image="/images/craft.jpg"
               href="/services#craft"
             />
             <ServiceCard
-              title="Luxury Hampers in Kasaragod"
-              description="AdSpot Event curates exquisite gift hampers in Kasaragod for corporate events, weddings, and special occasions."
+              title="Luxury Hampers"
+              description="Gift hampers for weddings, festivals and corporate gifting, packed to order."
               icon={Gift}
               image="/images/hamper.jpg"
               href="/services#hampers"
             />
           </div>
-          <div className="mt-12 text-center">
+          <div className="mt-14 text-center">
             <Button asChild variant="outline" className="gap-2">
               <Link href="/services">
-                View All AdSpot Event Services
+                View All Services
                 <ChevronRight className="h-4 w-4" />
               </Link>
             </Button>
@@ -106,13 +106,13 @@ export default function Home() {
       </section>
 
       {/* Portfolio Preview */}
-      <section className="w-full bg-gray-50 py-16" aria-label="AdSpot Event Portfolio - Kasaragod Event Planning">
+      <section className="w-full bg-gray-50 py-20 lg:py-24" aria-label="AdSpot Event Portfolio - Kasaragod Event Planning">
         <div className="container px-4">
-          <div className="mb-12 text-center">
-            <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <div className="mb-14 text-center">
+            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
               Our Portfolio
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
             Explore our recent work and get inspired for your next event.
             </p>
           </div>
@@ -147,10 +147,10 @@ export default function Home() {
               </Link>
             ))}
           </div>
-          <div className="mt-12 text-center">
+          <div className="mt-14 text-center">
             <Button asChild className="gap-2 bg-gold-500 hover:bg-gold-600">
               <Link href="/portfolio">
-                View Full AdSpot Event Portfolio
+                View Full Portfolio
                 <ChevronRight className="h-4 w-4" />
               </Link>
             </Button>
@@ -159,14 +159,14 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="w-full bg-white py-16" aria-label="AdSpot Event Client Testimonials - Kasaragod">
+      <section className="w-full bg-white py-20 lg:py-24" aria-label="AdSpot Event Client Testimonials - Kasaragod">
         <div className="container px-4">
-          <div className="mb-12 text-center">
-            <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <div className="mb-14 text-center">
+            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
               Client Testimonials
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
-            Hear what our clients have to say about their experience with AdSpot Event.
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
+            Five-star reviews from our clients on Google.
             </p>
           </div>
           <TestimonialCarousel />
@@ -174,14 +174,14 @@ export default function Home() {
       </section>
 
       {/* Quote Calculator */}
-      <section className="w-full bg-gray-50 py-16" aria-label="AdSpot Event Quote Calculator - Kasaragod">
+      <section className="w-full bg-gray-50 py-20 lg:py-24" aria-label="AdSpot Event Quote Calculator - Kasaragod">
         <div className="container px-4">
-          <div className="mb-12 text-center">
-            <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Get a Quick Quote from AdSpot Event - Kasaragod
+          <div className="mb-14 text-center">
+            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
+              Get a Quick Estimate
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
-              Use our calculator to get an estimate for your event planning and decoration services in Kasaragod.
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
+              Pick your event type and guest count for a rough idea of the cost. We'll send an exact quote after we talk.
             </p>
           </div>
           <div className="mx-auto max-w-3xl">
@@ -191,7 +191,7 @@ export default function Home() {
       </section>
 
       {/* Contact Preview */}
-      <section className="w-full bg-white py-16" aria-label="Contact AdSpot Event - Kasaragod Event Planning">
+      <section className="w-full bg-white py-20 lg:py-24" aria-label="Contact AdSpot Event - Kasaragod Event Planning">
         <div className="container px-4">
           <div className="grid gap-8 lg:grid-cols-2">
             <div className="relative overflow-hidden rounded-lg">
@@ -205,30 +205,35 @@ export default function Home() {
               <div className="absolute inset-0 bg-black/20" />
             </div>
             <div className="flex flex-col justify-center">
-              <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                Let's Create Something Special with AdSpot Event
+              <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
+                Let's Create Something Special
               </h2>
               <p className="mt-4 text-lg text-gray-600">
-                Ready to start planning your perfect event in Kasaragod? Contact AdSpot Event today and let's bring your vision to life with our expert event planning and decoration services.
+                Planning an event in Kasaragod? Call or WhatsApp us with your date and venue, and we'll help you bring your idea to life.
               </p>
               <div className="mt-8 space-y-4">
-                <div className="flex items-center gap-3">
+                <a href="tel:+917736353636" className="flex items-center gap-3 text-gray-600 hover:text-gold-600">
                   <Phone className="h-5 w-5 text-gold-500" />
-                  <span className="text-gray-600">+91 7736353636</span>
-                </div>
-                <div className="flex items-center gap-3">
+                  <span>+91 77363 53636 / +91 89074 88000</span>
+                </a>
+                <a href="mailto:adspotadvt@gmail.com" className="flex items-center gap-3 text-gray-600 hover:text-gold-600">
                   <Mail className="h-5 w-5 text-gold-500" />
-                  <span className="text-gray-600">contact@adspotevent.com</span>
-                </div>
-                <div className="flex items-center gap-3">
+                  <span>adspotadvt@gmail.com</span>
+                </a>
+                <a
+                  href="https://maps.google.com/?cid=7121169159539239525"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 text-gray-600 hover:text-gold-600"
+                >
                   <MapPin className="h-5 w-5 text-gold-500" />
-                  <span className="text-gray-600">AdSpot Event, Kasaragod, Kerala, India</span>
-                </div>
+                  <span>Bandichal Complex, Kasaragod, Kerala</span>
+                </a>
               </div>
               <div className="mt-8">
                 <Button asChild className="gap-2 bg-gold-500 hover:bg-gold-600">
                   <Link href="/contact">
-                    Contact AdSpot Event
+                    Contact Us
                     <ChevronRight className="h-4 w-4" />
                   </Link>
                 </Button>
@@ -239,21 +244,21 @@ export default function Home() {
       </section>
 
       {/* Instagram Feed Preview */}
-      <section className="w-full bg-gray-50 py-16" aria-label="AdSpot Event Instagram - Kasaragod Event Planning">
+      <section className="w-full bg-gray-50 py-20 lg:py-24" aria-label="AdSpot Event Instagram - Kasaragod Event Planning">
         <div className="container px-4">
-          <div className="mb-12 text-center">
-            <h2 className="font-serif text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Follow AdSpot Event on Instagram
+          <div className="mb-14 text-center">
+            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
+              Follow Us on Instagram
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
-              Stay updated with AdSpot Event's latest events and decorations in Kasaragod, Kerala.
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600">
+              Our latest setups, straight from @adspot_event.
             </p>
           </div>
           <InstagramFeed />
           <div className="mt-8 text-center">
             <Button asChild variant="outline" className="gap-2">
-              <Link href="https://www.instagram.com/adspot_event?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">
-                View AdSpot Event Instagram
+              <Link href="https://www.instagram.com/adspot_event" target="_blank" rel="noopener noreferrer">
+                View on Instagram
                 <ChevronRight className="h-4 w-4" />
               </Link>
             </Button>
